@@ -15,6 +15,7 @@ def render(title, page, content):
     canonical = SITE + ('/' if home else '/' + page)
     links = [('Research','index.html#selected-publications'), ('Projects','index.html#funded-projects'),
              ('Teaching','resources.html'), ('Speaking','index.html#speaking'), ('Media','index.html#media'),
+             ('Talks &amp; Media','talks-media.html'),
              ('CV',ASSETS+'tate_cv.pdf')]
     active = {url: ' aria-current="page"' if url == page else '' for _,url in links}
     nav = ''.join(f'<li><a href="{url}"{active[url]}>{label}</a></li>' for label,url in links)
