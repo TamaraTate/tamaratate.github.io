@@ -87,6 +87,9 @@ section[id] ul, .archive ul { padding-left:1.35rem; max-width:55rem; }
 .resource-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
 .panel { padding:1.35rem 1.5rem; background:var(--white); border:1px solid var(--rule); border-radius:.65rem; }
 .panel h2 { font-size:1.65rem; }
+.talks-preview { display:grid; grid-template-columns:clamp(5rem,12vw,9rem) minmax(0,1fr); align-items:start; gap:1rem; }
+.talks-preview h3 { margin:0 0 .3rem; }
+.talks-preview .citation { margin-bottom:.35rem; }
 .link-list { padding-left:1.25rem; }
 .resource-feature { margin-top:2rem; }
 figure { margin:1.5rem 0 0; }
