@@ -13,7 +13,7 @@ def part(name):
 def render(title, page, content):
     home = page == 'index.html'
     canonical = SITE + ('/' if home else '/' + page)
-    links = [('Research','index.html#selected-publications'), ('Projects','index.html#funded-projects'),
+    links = [('Research','index.html#selected-publications'), ('Projects','projects.html'),
              ('Teaching','resources.html'),
              ('Talks &amp; Media','talks-media.html'),
              ('CV',ASSETS+'tate_cv.pdf')]
