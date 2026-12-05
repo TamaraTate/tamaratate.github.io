@@ -69,6 +69,5 @@ homepage=f"""<div class="hero">
 {''.join(part(name) for name in sections)}
 <details class="section archive earlier"><summary>Conference work, resources, and earlier press coverage</summary>{part('earlier-work')}</details>"""
 write('Home','index.html',homepage)
-write('Teaching resources','resources.html',part('resources'))
 for slug, title in [('prior-research','Prior Research'),('technology','Technology'),('writing','Writing'),('exceptional-learners','Exceptional Learners')]:
     write(title,slug+'.html',f'<section class="section archive"><h1>{title}</h1>{part(slug)}</section>')
